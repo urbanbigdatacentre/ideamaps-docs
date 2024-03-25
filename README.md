@@ -21,6 +21,28 @@ To learn more about contributing to our documentation, please refer to the [CONT
 ## License
 This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details.
 
+
+## File Structure
+
+The repository contains the following files:
+
+### Top Level
+1. `README.md`: The main file that provides an overview of the repository.
+2. `CONTRIBUTING.md`: A file that provides guidelines for contributing to the project.
+3. `LICENSE.md`: A file that contains the license information for the project.
+
+### Documentation Content
+The `documentation-content` directory contains the following subdirectories:
+
+1. `📂modelling`: Contains documents related to the modelling aspect of the project.
+2. `📂understanding-our-data`: Contains documents related to understanding the data used in the project.
+3. `📂using-the-map`: Contains documents related to using the IDEAMAPS platform.
+4. `📂getting-started`: Contains documents related to getting started with the interface
+5. `📝release-notes`: Contains information about the features updated on each deployment of the project.
+6. `📝get-involved`: Contains information about how to get involved with the community.
+
+
+
 ## Code of Conduct
 
 This repository is based on the [Contributor Covenant](https://www.contributor-covenant.org/), version 2.0, available at https://www.contributor-covenant.org/version/2/0/code_of_conduct.html.
@@ -92,7 +114,7 @@ Or you can use triple backticks to create a code block:
 ```
 This is a code block
 ```
-# This is§ a title
+# This is a title
 ```
 
 7. Blockquotes: You can indicate blockquotes with a `>`:
@@ -102,15 +124,5 @@ This is a code block
 ```
 
 These are just the basics. Markdown has many other features such as tables, task lists, and emojis. You can learn more about them in the [Markdown Guide](https://www.markdownguide.org/).
-
-## File Structure
-
-The repository contains the following files:
-
-### Top Level
-1. `README.md`: The main file that provides an overview of the project.
-2. `CONTRIBUTING.md`: A file that provides guidelines for contributing to the project.
-3. `LICENSE.md`: A file that contains the license information for the project.
-
 
 

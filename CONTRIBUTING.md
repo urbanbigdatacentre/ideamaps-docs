@@ -12,22 +12,18 @@ We welcome contributions to the IDEAMAPS Data Ecosystem documentation repository
 3. Make your changes.
 4. Push your changes to your branch.
 5. Submit a pull request.
-6.Wait for your pull request to be reviewed.
+6. Wait for your pull request to be reviewed.
 7. Once your pull request is approved, it will be merged into the main branch.
 
-[//]: # (#### On GitHub)
+#### On GitHub
 
-[//]: # (1. Fork the repository.)
-
-[//]: # (2. Create a new branch for your changes.)
-
-[//]: # (3. Make your changes.)
-
-[//]: # (4. Submit a pull request.)
-
-[//]: # (5. Wait for your pull request to be reviewed.)
-
-[//]: # (6. Once your pull request is approved, it will be merged into the main branch.)
+1. Create a new branch for your changes.
+2. Find the file you want to edit or create a new file in the correct folder location.
+3. Click the pencil icon to edit the file.
+4. Make your changes.
+5. Submit a pull request from your branch to the `main` branch.
+6. Wait for your pull request to be reviewed.
+7. Once your pull request is approved, it will be merged into the main branch.
 
 ## Pull Request Process
 
@@ -50,6 +46,83 @@ Great suggestions tend to have:
 - A URL or page where the suggestion is needed
 - Be specific!
 - Give sample replacement text if you can.
+
+## Using Markdown
+
+Markdown is a lightweight markup language with plain text formatting syntax. It is designed so that it can be converted to HTML and many other formats using a tool by the same name. Markdown is often used to format readme files, for writing messages in online discussion forums, and to create rich text using a plain text editor.
+
+You can learn more about Markdown by visiting the following link: [Markdown Guide](https://www.markdownguide.org/)
+
+Here are some examples to get you started:
+
+Sure, here are some basic examples of how to use Markdown:
+
+1. Headers: You can create a header by using the `#` symbol. The number of `#` symbols you use will determine the size of the header. For example:
+
+```markdown
+# This is an H1
+## This is an H2
+### This is an H3
+```
+
+2. Emphasis: You can make text bold or italic. For example:
+
+```markdown
+*This text will be italic*
+**This text will be bold**
+```
+
+3. Lists: You can create unordered and ordered lists. For example:
+
+```markdown
+Unordered list:
+- Item 1
+- Item 2
+  - Item 2a
+  - Item 2b
+
+Ordered list:
+1. Item 1
+2. Item 2
+3. Item 3
+   1. Item 3a
+   2. Item 3b
+```
+
+4. Links: You can create an inline link by wrapping link text in brackets `[ ]`, and then wrapping the URL in parentheses `( )`. For example:
+
+```markdown
+[GitHub](http://github.com)
+```
+
+5. Images: You can add an image by using the following syntax:
+
+```markdown
+![GitHub Logo](/images/logo.png)
+```
+
+6. Code: You can indicate code by using backticks:
+
+```markdown
+Inline `code` has `back-ticks around` it.
+```
+
+Or you can use triple backticks to create a code block:
+
+```markdown
+```
+This is a code block
+```
+# This is a title
+```
+
+7. Blockquotes: You can indicate blockquotes with a `>`:
+
+```markdown
+> This is a quote.
+```
+
+These are just the basics. Markdown has many other features such as tables, task lists, and emojis. You can learn more about them in the [Markdown Guide](https://www.markdownguide.org/).
 
 ## License
 By contributing, you agree that your contributions will be licensed under this repository's MIT License.
