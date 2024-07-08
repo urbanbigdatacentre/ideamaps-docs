@@ -9,4 +9,6 @@ Test content.
 
 Here is some more content.
 
+# Here is a heading
 
+This file ...
