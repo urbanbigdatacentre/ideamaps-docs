@@ -4,8 +4,7 @@ author: grace.gielink@glasgow.ac.uk
 category: General
 tags: [community, engagement]
 ---
-
-# “Slum” Modelling Community of Practice
+# Slum Modelling Community of Practice
 
 Coordinated by members of the IDEAMAPS Data Ecosystem project, the “Slum” Modelling Community of Practice (CoP) brings together individuals who model slums, informal settlements, and other deprived urban areas in the Global South using machine-learning/AI techniques and open data sources.
 
@@ -23,7 +22,7 @@ The CoP meets virtually every few months to share ideas that might help us all t
 
 ## Format
 
-The CoP is a creative space shaped by the members, where unfinished and bold ideas are welcomed. The meetings are intended to be small (<20 people) and semi-focused around a topic to promote productive exchange.
+The CoP is a creative space shaped by the members, where unfinished and bold ideas are welcomed. The meetings are intended to be small (less than 20 people) and semi-focused around a topic to promote productive exchange.
 
 ## How to Join
 
