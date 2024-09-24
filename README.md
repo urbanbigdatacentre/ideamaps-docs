@@ -4,7 +4,7 @@ This repository is a collection of documents for users to learn about the IDEAMA
 
 ## Getting Started
 
-Clone the repository using the followindfdfg command:
+Clone the repository using the following command:
 
 ```bash
 git clone https://github.com/urbanbigdatacentre/ideamaps-docs.git`
