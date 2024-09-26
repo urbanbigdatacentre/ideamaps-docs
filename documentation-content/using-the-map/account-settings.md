@@ -12,7 +12,7 @@ You can change the preferences associated with your account on the account setti
 You initially set your settings when you sign up for an account with our platform. The settings include information about **location preferences** your **personal information** and how much **data you’d like to share** with us.
 
 <aside>
-💡 Note: In order to change your settings - you must be logged in. To log in / create an account (click here)[/account/login].
+💡 Note: In order to change your settings - you must be logged in. To log in / create an account [click here](/account/login).
 </aside>
 
 <img src="/docs/using-the-map/account-settings/account-settings-main.png" alt="account-settings-main" width="100%"/>
@@ -38,7 +38,7 @@ This information is about where you live and spend most of your time. We ask to 
 5. Click on the search bar and start typing the area that you live in.
 6. Wait for the search bar to return a relevant result.
 7. Click on the option that matches the area you live in.
-8. That’s it - Click apply changes at the bottom of the page to save this preference.
+8. That’s it - Click Apply Changes at the bottom of the page to save this preference.
 
 
 
@@ -59,13 +59,13 @@ We currently operate in three pilot cities; Nairobi, Kenya - Lagos, Nigeria - Ka
 2. Find the section ‘My Location > Your City to Map’
 3. Click on the dropdown menu
 4. Choose another city from the list.
-5. That’s it - Click apply changes to save this preference.
+5. That’s it - Click Apply Changes to save this preference.
 
 ### GPS Data
 
-Its useful for us to know your location when you are interacting with the interface. This is particularly useful to us when your are classifying our data. Your GPS data send a signal to our platform telling us where you were when you made that classification. We can use this information to improve the accuracy of our models.
+Its useful for us to know your location when you are interacting with the interface. This is particularly useful to us when you are classifying our data. Your GPS data sends a signal to our platform telling us where you were when you made that classification. We can use this information to improve the accuracy of our models.
 
-We will ask you for permission to access your GPS data when you sign up to our app and then this will be checked everytime that you use the map.
+We will ask you for permission to access your GPS data when you sign up to our app and then this will be checked every time that you use the map.
 
 <aside>
 💡 If you agree to sending us GPS data - your device will ask you to confirm this choice. We won’t be able to collect GPS data from you unless you agree to this.
@@ -76,7 +76,7 @@ We will ask you for permission to access your GPS data when you sign up to our a
 
 1. Navigate to the Account Settings page.
 2. Find the section ‘My Location > GPS Data’
-3. Click the toggle switch on the right hand side of this section.
+3. Click the toggle switch on the right-hand side of this section.
 4. The toggle should be blue to indicate ‘Yes’ and grey to indicate ‘No.
 5. That’s it - Click Apply Changes to save this preference
 
@@ -85,7 +85,7 @@ We will ask you for permission to access your GPS data when you sign up to our a
 When you sign up to our app - we ask you to fill in the following personal information:
 
 - Display Name - Used to represent your account across the app
-- Email - Used to log you in to your account and so we can contact you
+- Email - Used to log you into your account and so we can contact you
 
 **Change your personal information**
 
@@ -98,7 +98,7 @@ When you sign up to our app - we ask you to fill in the following personal infor
 
 ## Data Sharing
 
-There are 2 aspects of data sharing preferences that you can set within your Account Settings. These are related to whether you’d like to **rece**i**ve notifications** and whether you’d be happy to **share statistics** on your app usage with us.
+There are 2 aspects of data sharing preferences that you can set within your Account Settings. These are related to whether you’d like to **receive notifications** and whether you’d be happy to **share statistics** on your app usage with us.
 
 Receiving notifications means that we’d like to send you updates about new activity in your city. You can turn this off at any time using the Account Settings toggle switch.
 
@@ -108,7 +108,7 @@ Sharing statistics with us means that we will collect information about how you 
 
 1. Navigate to your Account Settings page.
 2. Find the section ‘Data Sharing > Notifications’
-3. Click the toggle switch on the right hand side of this section.
+3. Click the toggle switch on the right-hand side of this section.
 4. The toggle should be blue to indicate ‘Yes’ and grey to indicate ‘No.
 5. That’s it - Click Apply Changes to save this preference
 
@@ -116,6 +116,6 @@ Sharing statistics with us means that we will collect information about how you 
 
 1. Navigate to your Account Settings page.
 2. Find the section ‘Data Sharing > Share Statistics’
-3. Click the toggle switch on the right hand side of this section.
+3. Click the toggle switch on the right-hand side of this section.
 4. The toggle should be blue to indicate ‘Yes’ and grey to indicate ‘No.
 5. That’s it - Click Apply Changes to save this preference.
