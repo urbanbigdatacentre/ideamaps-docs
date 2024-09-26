@@ -35,20 +35,18 @@ THE PLATFORM is the heart of the “data ecosystem,” where all outputs of exis
 
 ## What does the platform do?
 
-[Our data](https://www.notion.so/Our-Data-b6a81fde20344b3089381e90c77b8761?pvs=21) is presented in the platform as 100m x 100m coloured rectangles (grid cells) on top of our [basemap](https://www.notion.so/Our-Map-51d422ac3212464a8ea825dd0608197d?pvs=21). This takes the shape of a grid. This grid represents data produced about different areas of the city by our modelling processes.
+[Our data](/docs/our-data/the-grid) is presented in the platform as 100m x 100m coloured rectangles (grid cells) on top of our [basemap](/docs/using-the-map/our-map). This takes the shape of a grid. This grid represents data produced about different city areas by our modelling processes.
 
 <aside>
-💡 ***The platform** allows users to interact with our maps by submitting feedback about the model classifications as shown in the grid. This feedback process is called [“validation.”](https://www.notion.so/How-To-Validate-Our-Data-5b2b21016e314560bc721ca58f4dc86c?pvs=21)*
-
+💡 The platform allows users to interact with our maps by submitting feedback about the model classifications as shown in the grid. This feedback process is called [validation](/docs/using-the-map/how-to-validate-our-data).
 </aside>
 
 When users participate in validation activities in the platform, they can improve the information we have about their cities by confirming the classifications shown in the grid or correcting them.
 
-For example, if our map shows a 100m x 100m area classified as having LOW levels of informality, but a user who lives in that area understands it to have HIGH levels of informality, they can correct the classification within the platform.
+For example, suppose our map shows a 100m x 100m area classified as having LOW levels of informality, but a user who lives in that area understands it to have HIGH levels of informality. In that case, they can validate accordingly within the platform.
 
 <aside>
 💡 Our data is predictions only  - You can validate our data— to read more about this, click here.
-
 </aside>
 
 ### How to validate our data?
@@ -63,11 +61,10 @@ For example, if our map shows a 100m x 100m area classified as having LOW levels
 <img src="/docs/general/introduction/how-to-validate-our-data.png" alt="how-to-validate-our-data" width="100%"/>
 
 > For more information, you can read about past validation activities [here](https://tabby-vacuum-d3b.notion.site/2024-IDEAMAPS-Data-Ecosystem-Stakeholder-Workshops-Report-979d82ddab3449ff915ee4deb1b76f61?pvs=74).
->
 
 ## Looking at Our Map
 
-You can use our map to explore data about different types of urban deprivation within cities. The map shows data that has been created by [IDEAMAPS models](https://www.notion.so/Overview-b82e9daf80954951bb81a7f839a7be0c?pvs=21) that analyse different characteristics of urban spaces.
+You can use our map to explore data about different types of urban deprivation within cities. The map shows data created by IDEAMAPS modelling teams that analyse different characteristics of urban spaces.
 
 There are two parts of our maps to consider. It is important to understand how these two layers are different from one another.
 
@@ -78,5 +75,4 @@ There are two parts of our maps to consider. It is important to understand how t
 
 Together, the basemap layer and the data layer make up what you can see on our map. You can control how each of them appears using the Map Controls at the bottom left of your screen.
 
-> For further information and instruction, visit the page: [Our Map](https://www.notion.so/Our-Map-51d422ac3212464a8ea825dd0608197d?pvs=21)
->
+> For further information and instruction, visit the page: [Our Map](/docs/using-the-map/our-map)
