@@ -11,8 +11,7 @@ When you are exploring our map - you’ll need to locate yourself. This means fi
 
 There are a number of ways for you to find areas you know on our maps. You can use the search bar to search for a location - you can move around the map by dragging or zooming - you can also click the location dot within your map controls to move directly to your current GPS location.
 
-> If you are looking for information on how to interpret our map - check out this documentation page on [Our Map](https://www.notion.so/Our-Map-51d422ac3212464a8ea825dd0608197d?pvs=21)
->
+> If you are looking for information on how to interpret our map - check out this documentation page on [Our Map](/docs/using-the-map/our-map).
 
 Finding places you are familiar with on maps can be difficult.
 
@@ -24,7 +23,7 @@ There are a few ways that you can try to locate yourself on the map.
 
 <aside>
 💡 **Tip:** If you are trying to find a place on the Map it can help to make your grid layer more transparent. This way - you can see the basemap layer more clearly. 
-For instructions on how to do this - see our [**docs here**](https://www.notion.so/Our-Map-51d422ac3212464a8ea825dd0608197d?pvs=21).
+For instructions on how to do this - see our [docs here](/docs/using-the-map/our-map).
 
 </aside>
 
@@ -99,12 +98,12 @@ To find locations on your map - use the search bar at the top left of the screen
 
 ## Finding Your Current GPS Location
 
-You can use the blue button within the Map Controls to navigate directly to your current gps location.
+You can use the blue button within the Map Controls to navigate directly to your current GPS location.
 
 This is particularly useful if you want to navigate quickly to the area you live / work or are currently in.
 
 <aside>
-💡 To allow our platform to find you current GPS location - we need to have permission to access this information. You can check this setting in your account settings page. For more information see our documentation on [Account Settings](https://www.notion.so/Account-Settings-3ab28e5d6dd44bd6b83603e52b9ba547?pvs=21).
+💡 To allow our platform to find you current GPS location - we need to have permission to access this information. You can check this setting in your account settings page. For more information see our documentation on [Account Settings](/docs/).
 
 </aside>
 
@@ -113,4 +112,4 @@ This is particularly useful if you want to navigate quickly to the area you live
 1. Locate the Map Controls menu in the bottom left of your screen.
 2. Click the blue button.
 3. Your map should immediately navigate to your current GPS location.
-4. If this didn’t work - check whether we have access to your GPS data. We need this to enable this feature. See our [Account Settings](https://www.notion.so/Account-Settings-3ab28e5d6dd44bd6b83603e52b9ba547?pvs=21) documentation for more info.
+4. If this didn’t work - check whether we have access to your GPS data. We need this to enable this feature. See our [Account Settings](/docs/using-the-map/account-settings) documentation for more info.
