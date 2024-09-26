@@ -15,7 +15,7 @@ Between 2020 and 2021, the IDEAMAPS Network team engaged key stakeholders, foste
 
 ## City Selection
 
-For the IDEAMAPS Data Ecosystem project, we selected ***Nairobi (Kenya*** 🇰🇪***), Lagos (Nigeria*** 🇳🇬***) and Kano (Nigeria*** 🇳🇬***)*** as the pilot study areas because our in-country team members have extensive collaborations in place with local government, planning and health departments, and Community Based Organisations. Nairobi, Lagos, and Kano represent multiple country contexts, different urban landscapes, and a comparison between capital and secondary cities.
+For the IDEAMAPS Data Ecosystem project, we selected **Nairobi (Kenya 🇰🇪)**, **Lagos (Nigeria 🇳🇬)** and **Kano (Nigeria 🇳🇬)** as the pilot study areas because our in-country team members have extensive collaborations in place with local government, planning and health departments, and Community Based Organisations. Nairobi, Lagos, and Kano represent multiple country contexts, different urban landscapes, and a comparison between capital and secondary cities.
 
 ### Images of Our Study Cities
 
@@ -38,8 +38,6 @@ Some characteristics related to deprivation in Nairobi, Lagos, and Kano include:
 - Access barriers to healthcare
 - Lack of accessibility for safety services like fire prevention
 - Evictions
-
-## City Boundaries
 
 ## Expansion
 
