@@ -21,4 +21,4 @@ If you are interested in facilitating something like this in your community, ple
 
 We are looking for data scientists and GIS experts interested in helping us improve the way we model deprivation and “slum” areas.
 
-We use a variety of data sources like satellite imagery and street view. If you have ideas or are curious to learn more, we have Community of Practice which you can read more about [here](https://www.notion.so/Slum-Modelling-Community-of-Practice-8d17ddae3b214db5a80e98a0fa5a6683?pvs=21).
+We use a variety of data sources like satellite imagery and street view. If you have ideas or are curious to learn more, we have Community of Practice which you can read more about [here](/docs/general/community-of-practise).
