@@ -14,15 +14,14 @@ But without local knowledge and understanding - our data is only a prediction. W
 You can validate the data that you see on the app. We want you to validate areas that you are familiar with. Find an area on our map that you know - explore the grid data in the area - double click on the grid cells to start validating.
 
 <aside>
-💡 For more information about the different data you see on our map - read the documentation we wrote on Our Map.
-
+💡 For more information about the different data you see on our map - read the documentation we wrote on [Our Map](/docs/using-the-map/our-map).
 </aside>
 
 <img src="/docs/using-the-map/how-to-validate-our-data/validation-main.png" alt="validation-main" width="100%"/>
 
 **A Quick Note on Our Data**
 
-It’s important to remember that Our Map shows different kinds of data. The **Basemap** layer shows you places and features of your city. The ****layer showing **our grid data you** coloured squares to represent different types of deprivation as either Low - Medium - High classifications in 100x100m areas.
+It’s important to remember that Our Map shows different kinds of data. The **Basemap** layer shows you places and features of your city. The layer showing **our grid data** shows coloured squares to represent different types of deprivation as either Low - Medium - High classifications in 100x100m areas.
 
 You can only validate data on our **Grid** layer. This means that when we talk about **validation** - we are asking you to submit your opinions on whether you think the Low - Medium - High classifications are correct.
 
@@ -45,15 +44,15 @@ You can interact with grid cells on our map to validate the data you see. Each g
 
 <aside>
 📝 For more information on the how to interpret the difference between Low - Medium - High classifications, take a look at the dataset specific documentation.
-
-- Urban Informality
 </aside>
 
-Validation means interacting with our grid cells. You can double click on grid cells to change their classifcation. Double clicking on a Low (blue) grid cell will change it’s appearance to a Medium (orange) cell.
+Validation means interacting with our grid cells. You can double click on grid cells to change their classifcation. Double-clicking on a Low (blue) grid cell two times will change it’s appearance to a Medium (orange) cell.
 
-This action suggests that you think the area is incorrectly classified as Low for the dataset you are exploring. Instead - you think - it should be classified as Medium.
+This action suggests that you think the area is incorrectly classified as Low. Instead - you think - it should be classified as Medium.
 
-You can also confirm that you think our classification of a grid cell is correct. For example - if a grid cell is Low (blue) and you think this is correct, double click on the grid cell one time - this will turn it to Medium (orange). Double click again - this will turn it to High (red). Double click for a third time to return the cell to it’s original classification - Low (blue). You’ll see a tick marker in the grid cell that indicates that you’ve validated the cell and think that it is correct.
+You can also confirm that you think our classification of a grid cell is correct. For example - if a grid cell is Low (blue) and you think this is correct, double click on the grid cell one time - this will bring up a tick marker to indicate that you agree with the classification. 
+
+If you double-click again - this will turn it to Medium (orange). Double click a third time - this will turn it to High (red). 
 
 **Validating Grid Data**
 
@@ -64,10 +63,11 @@ To validate the classifications of Low - Medium - High you see on our grid cells
 3. Make sure you have located yourself correctly - do you recognise road names / buildings?
 4. Explore the grid data classifications in the area.
 5. Do you agree with the classifications?
-6. Double click / tap on a cell to change it’s classification.
-7. Double click / tap on a cell - again - to change it’s classification for a second time.
-8. Double click / tap on a cell - for a third time -  to return to the cell to it’s original classification.
-9. That’s it - our data is improved every time you validate one of our grid cells.
+6. Double-click on a cell to agree with a classification - a tick icon will appear to indicate you agree with the original data.
+7. Double-click on a cell - again - to change it’s classification.
+8. Double-click on a cell - for a third time -  to change its classification again.
+9. Double-click another time will return to the original data with a tick.
+10. That’s it - our data is improved every time you validate one of our grid cells.
 
 ## What is Validation?
 
@@ -83,20 +83,15 @@ To understand what validation is - it’s important to understand these two key 
 To create the data you see on our grid, our team of modellers analyse different features of urban environments. These features are things such as building arrangement, road networks . These features are recorded in different datasets that we collect as part of the modelling process.
 
 > Importantly each type of dataset that can explore on the grid has a different modelling process and involves the analysis of different features.
->
 
 Each feature is analysed and then combined to form a new dataset that describes the make up of the city in terms of these features. Based on this dataset - we can use a model to predict a level of deprivation across the city in 100x100m grid cells.
 
 The outputs of this prediction is the data that you see on the grid.
 
-<aside>
-📝 For more information on our modelling process - read our documentation here.
-
-</aside>
 
 **The Input of Local Knowledge**
 
-Because our model results are only predictions - it’s important to recognise that they are not perfect. They are estimates only**.**
+Because our model results are only predictions - it’s important to recognise that they are not perfect. They are estimates only.
 
 This means that we need local knowledge to improve the data. With input from people who are familiar with the areas we generate data about - our estimations can come closer to presenting data that truly represents the realities of people’s experience.
 
