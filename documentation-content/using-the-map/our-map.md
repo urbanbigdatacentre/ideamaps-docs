@@ -7,7 +7,7 @@ tags: [map, how to use]
 
 # Our Map
 
-You can use our map to explore data about different types of urban deprivation within cities. The map shows data that has been created by [IDEAMAPS models](https://www.notion.so/Overview-b82e9daf80954951bb81a7f839a7be0c?pvs=21) that analyse different characteristics of urban spaces.
+You can use our map to explore data about different types of urban deprivation within cities. The map shows data created by models created by the IDEAMAPS modelling group that analyse different characteristics of urban spaces.
 
 <aside>
 💡 **Our Cities**
@@ -16,8 +16,7 @@ We currently have maps for 3 cities: **Lagos**, Nigeria - **Kano**, Nigeria - **
 
 </aside>
 
-> For information about the types of data shown on our map - start with this page on [Our Data](https://www.notion.so/Our-Data-b6a81fde20344b3089381e90c77b8761?pvs=21)
->
+> For information about the types of data shown on our map - start with this page on [Our Data](/docs/our-data/the-grid)
 
 We have different datasets to explore on our map for each of the cities listed above. You can control which dataset you are looking at using the Subdomain Menu at the top right of the map. You can control which city you are exploring using the City Menu within the right sidebar.
 
@@ -57,13 +56,13 @@ These features are associated with text labels that describe the name of that fe
 
 </aside>
 
-If you are having difficulty finding places on our map, take a look at our documentation on [Locating Yourself](https://www.notion.so/Locating-Yourself-428d83e62fc4442ca7d9bc07c9c3cfc4?pvs=21).
+If you are having difficulty finding places on our map, take a look at our documentation on [Locating Yourself](/docs/using-the-map/locating-yourself).
 
 ### Reading Our Data
 
-Our data is presented as 100m x 100m coloured rectangles (grid cells) on top of our basemap. This takes the shape of a grid. This grid represents data produced about different areas of the city by our modelling processes. We have a whole documentation page to read for more information about [The Grid](https://www.notion.so/The-Grid-b63f3d1fefa74b1f84f4a650afc80206?pvs=21).
+Our data is presented as 100m x 100m coloured rectangles (grid cells) on top of our basemap. This takes the shape of a grid. This grid represents data produced about different areas of the city by our modelling processes. We have a whole documentation page to read for more information about [The Grid](/docs/our-data/the-grid).
 
-It is very important to understand which dataset you are viewing when you look at our map. Each dataset studies a different type of urban deprivation. The colours of grid cells represent the value of urban deprivation for the dataset you are looking at. For more information about this - read the documentation on [Our Data](https://www.notion.so/Our-Data-b6a81fde20344b3089381e90c77b8761?pvs=21).
+It is very important to understand which dataset you are viewing when you look at our map. Each dataset studies a different type of urban deprivation. The colours of grid cells represent the value of urban deprivation for the dataset you are looking at.
 
 For all datasets you can explore, cells within the grid can be 1 of 3 colours:
 
@@ -77,7 +76,7 @@ For all datasets you can explore, cells within the grid can be 1 of 3 colours:
 
 ## Switching Subdomains
 
-For each city - our map presents a series of dataset options called subdomains. These are different datasets that study different types of urban deprivation within each city. For more information about our subdomains - read the documentation page on [Subdomains](https://www.notion.so/Subdomains-a6d493f392644287a7b47489de2efd3f?pvs=21).
+For each city - our map presents a series of dataset options called subdomains. These are different datasets that study different types of urban deprivation within each city.
 
 You can change the subdomain using the Subdomain Menu. Changing the subdomain means you will see a different dataset represented on our map. The colours of the rectangles within our grid will change to reflect the new values contained within the new subdomain dataset.
 
