@@ -12,7 +12,7 @@ You can change the preferences associated with your account on the account setti
 You initially set your settings when you sign up for an account with our platform. The settings include information about **location preferences** your **personal information** and how much **data you’d like to share** with us.
 
 <aside>
-💡 Note: In order to change your settings - you must be logged in. To log in / create an account [click here](/account/login).
+💡 Note: In order to change your settings - you must be logged in. To log in / create an account (click here)[/account/login].
 </aside>
 
 <img src="/docs/using-the-map/account-settings/account-settings-main.png" alt="account-settings-main" width="100%"/>
