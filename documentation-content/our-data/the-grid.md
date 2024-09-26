@@ -20,7 +20,7 @@ Our grid is the collection of colourful rectangles that you can see on our map. 
 You will quickly notice that these rectangles (grid cells) are coloured. These colours represent the classifications made by our models. Each dataset that you can explore on our map will change the colors of the rectangles because the classifications for each dataset are different.
 
 <aside>
-💡 For more information on changing the dataset that is presented on the Grid - take a look at the documentation here. [OUR MAP]
+💡 For more information on changing the dataset that is presented on the Grid - take a look at the documentation on [our map](/docs/using-the-map/our-map).
 
 </aside>
 
@@ -54,14 +54,12 @@ To aggregate the model outputs, we use the [Global Human Settlement Layer - GHSL
 
 The extent of the area captured by this spatial indexing system can be identified as the Functional Urban Area (FUA) of each city studied in the IDEAMAPS network of projects.
 
-> Our definition of a Functional Urban Area is as follows:
+Our definition of a Functional Urban Area is as follows:
 
-*“Areas determined by actual urban sprawl and human activities, encompassing the core city and economically or socially integrated surrounding regions.”*
->
+> **“Areas determined by actual urban sprawl and human activities, encompassing the core city and economically or socially integrated surrounding regions.”**
 
 This diverges from administrative boundaries which are typically defined by government organisations.
 
 <aside>
 💡 If you have any further questions about the grid that we use across our map - please get in touch with [admin@ideamaps.org](mailto:admin@ideamaps.org)
-
 </aside>
