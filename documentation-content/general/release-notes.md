@@ -1,3 +1,10 @@
+---
+title: Release Notes
+author: andrew.c.c.clarke@glasgow.ac.uk
+category: General
+tags: [platform, updates]
+---
+
 # Release Notes
 
 We are actively making changes to our platform. These changes are all aimed towards improving your experience and can be related to problems we find, new features or a way of us responding directly to your feedback.
