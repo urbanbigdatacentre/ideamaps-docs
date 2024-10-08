@@ -55,25 +55,25 @@ Cookies are useful for several reasons. From a technical point of view, they all
 
 ###### **Google Analytics**
 
-o Cookie name: _ga
+- Cookie name: _ga
 
-o Entity: Google Analytics (https://policies.google.com/privacy?hl=en-US)
+- Entity: Google Analytics (https://policies.google.com/privacy?hl=en-US)
 
-o Type of cookie: Analysis cookie
+- Type of cookie: Analysis cookie
 
-o Description: cookie used to identify unique users
+- Description: cookie used to identify unique users
 
-o Retention period: two years
+- Retention period: two years
 
-o Cookie name: _gid
+- Cookie name: _gid
 
-o Entity: Google Analytics (https://policies.google.com/privacy?hl=en-US)
+- Entity: Google Analytics (https://policies.google.com/privacy?hl=en-US)
 
-o Type of cookie: Analysis cookie
+- Type of cookie: Analysis cookie
 
-o Description: cookie used to identify users
+- Description: cookie used to identify users
 
-o Retention period: 24 hours
+- Retention period: 24 hours
 
 # **Who Are the Recipients of the Information? Where Are They Located?**
 
