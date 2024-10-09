@@ -61,6 +61,6 @@ For each indicator (Buildings, Roads, and Population), our modellers used a set 
 <aside>
 💡 Together, these indicators combine to form the different classifications of morphological informality that you see reflected in the grid cells on our map. 
 
-To learn more about how you can help improve the accuracy of these classifications, visit our page on [How to Validate Our Data](https://www.notion.so/How-To-Validate-Our-Data-5b2b21016e314560bc721ca58f4dc86c?pvs=21).
+To learn more about how you can help improve the accuracy of these classifications, visit our page on [How to Validate Our Data](/docs/using-the-map/how-to-validate-our-data).
 
 </aside>
