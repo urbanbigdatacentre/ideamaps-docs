@@ -1,3 +1,10 @@
+---
+title: Morphological Informality
+author: grace.gielink@glasgow.ac.uk
+category: Our Data
+tags: [deprivation, datasets]  
+---
+
 # Morphological Informality
 
 Morphological Informality is a dataset focused on mapping the difference between formally planned and informally planned areas of cities as an indication of urban deprivation. The levels of “morphological informality” are classified as **Low morphological informality, Medium morphological informality, or High morphological informality**. Generally, higher levels of informality are related to more deprived areas.
