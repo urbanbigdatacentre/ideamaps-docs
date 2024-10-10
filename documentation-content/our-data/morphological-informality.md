@@ -25,44 +25,36 @@ For each indicator (Buildings, Roads, and Population), our modellers used a set 
 ### Buildings
 
 *Low*
-<div style='display: flex; gap: 25px; justify-content: center; align-items: center'>
-    <blockquote style='width: 50%;'> Buildings are large, detached from each other with formal arrangements and low density of at least 500 buildings per km2.</blockquote>
-    <img style='width: 50%;' src="/docs/our-data/morphological-informality/buildings-low.png" alt="buildings-low" width="100%"/>
-</div>
+<blockquote > Buildings are large, detached from each other with formal arrangements and low density of at least 500 buildings per km2.</blockquote>
+<img src="/docs/our-data/morphological-informality/buildings-low.png" alt="buildings-low"/>
+
 
 *Medium*
-<div style='display: flex; gap: 25px; justify-content: center; align-items: center'>
-    <blockquote style='width: 50%;'> Buildings are small and dense OR have variable building arrangements with moderate density of at least 1,500 buildings per km2.</blockquote>
-    <img style='width: 50%;' src="/docs/our-data/morphological-informality/buildings-low.png" alt="buildings-medium" width="100%"/>
-</div>
+<blockquote> Buildings are small and dense OR have variable building arrangements with moderate density of at least 1,500 buildings per km2.</blockquote>
+<img src="/docs/our-data/morphological-informality/buildings-low.png" alt="buildings-medium"/>
 
 *High*
-<div style='display: flex; gap: 25px; justify-content: center; align-items: center'>
-    <blockquote style='width: 50%;'> Buildings are small and dense OR have variable building arrangements with moderate density of at least 1,500 buildings per km2.</blockquote>
-    <img style='width: 50%;' src="/docs/our-data/morphological-informality/buildings-high.png" alt="buildings-high" width="100%"/>
-</div>
+<blockquote > Buildings are small and dense OR have variable building arrangements with moderate density of at least 1,500 buildings per km2.</blockquote>
+<img src="/docs/our-data/morphological-informality/buildings-high.png" alt="buildings-high"/>
 
 
 ### Roads
 
 *Low*
-<div style='display: flex; gap: 25px; justify-content: center; align-items: center'>
-    <blockquote style='width: 50%;'> Roads are paved and wide with uniform paths. The paved road density is at least 1.25 km per km2.</blockquote>
-    <img style='width: 50%;' src="/docs/our-data/morphological-informality/roads-low.png" alt="roads-low" width="100%"/>
-</div>
+<blockquote> Roads are paved and wide with uniform paths. The paved road density is at least 1.25 km per km2.</blockquote>
+<img  src="/docs/our-data/morphological-informality/roads-low.png" alt="roads-low"/>
+
 
 
 *Medium*
-<div style='display: flex; gap: 25px; justify-content: center; align-items: center'>
-    <blockquote style='width: 50%;'>There are both paved and unpaved roads, with a combination of planned and unplanned paths. The paved road density is at least 0.76 km per km2.</blockquote>
-    <img style='width: 50%;' src="/docs/our-data/morphological-informality/roads-medium.png" alt="roads-medium" width="100%"/>
-</div>
+<blockquote>There are both paved and unpaved roads, with a combination of planned and unplanned paths. The paved road density is at least 0.76 km per km2.</blockquote>
+<img src="/docs/our-data/morphological-informality/roads-medium.png" alt="roads-medium"/>
+
 
 *High*
-<div style='display: flex; gap: 25px; justify-content: center; align-items: center'>
-    <blockquote style='width: 50%;'>Paths and roads are narrow and unpaved. The paved road density is at least 0.3 km per km2.</blockquote>
-    <img style='width: 50%;' src="/docs/our-data/morphological-informality/roads-high.png" alt="roads-high" width="100%"/>
-</div>
+
+<blockquote>Paths and roads are narrow and unpaved. The paved road density is at least 0.3 km per km2.</blockquote>
+<img src="/docs/our-data/morphological-informality/roads-high.png" alt="roads-high" />
 
 
 <aside>
