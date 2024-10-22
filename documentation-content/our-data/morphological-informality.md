@@ -14,52 +14,34 @@ Morphological Informality is a dataset focused on mapping the difference between
 
 </aside>
 
-## Main Indicators of Morphological Informality
+## Definitions of Morphological Informality Levels
 
-The dataset combines three main indicators of morphological informality: Building Density and Arrangements, Road Arrangements, and Population Density.
+The dataset relates the form, structure, and arrangement (that is, morphology) of buildings and roads to informality.
+Together, these indicators help predict the level of morphological informality —> **Low, Medium, or High.**
 
-Together, these indicators help predict the level of informality —> **Low, Medium, or High.**
+Our modellers defined a set of rules based on the morphology of buildings and roads to classify the data into the categories Low, Medium, and High.
 
-For each indicator (Buildings, Roads, and Population), our modellers used a set of parameters to classify the data into the categories of Low, Medium, and High. Below, we describe those parameters.
+Below, we give the adopted definitions of the morphological deprivation levels.
 
-### Buildings
 
-*Low*
-<blockquote > Buildings are large, detached from each other with formal arrangements and low density of at least 500 buildings per km2.</blockquote>
+### Low
+<blockquote > Buildings are larger, detached from one another, and regularly arranged. It is easy to visualise roads, pathways, or open spaces between them. Areas with no buildings are also categorised as low. </blockquote>
 <img src="/docs/our-data/morphological-informality/buildings-low.png" alt="buildings-low"/>
+<img src="/docs/our-data/morphological-informality/roads-low.png" alt="roads-low"/>
 
 
-*Medium*
-<blockquote> Buildings are small and dense OR have variable building arrangements with moderate density of at least 1,500 buildings per km2.</blockquote>
-<img src="/docs/our-data/morphological-informality/buildings-low.png" alt="buildings-medium"/>
-
-*High*
-<blockquote > Buildings are small and dense OR have variable building arrangements with moderate density of at least 1,500 buildings per km2.</blockquote>
-<img src="/docs/our-data/morphological-informality/buildings-high.png" alt="buildings-high"/>
-
-
-### Roads
-
-*Low*
-<blockquote> Roads are paved and wide with uniform paths. The paved road density is at least 1.25 km per km2.</blockquote>
-<img  src="/docs/our-data/morphological-informality/roads-low.png" alt="roads-low"/>
-
-
-
-*Medium*
-<blockquote>There are both paved and unpaved roads, with a combination of planned and unplanned paths. The paved road density is at least 0.76 km per km2.</blockquote>
+### Medium
+<blockquote> Buildings are small and close together (it can be hard to visualise roads, pathways, or spaces between them) OR buildings are irregularly arranged (with varying alignment to neighbouring structures). Roads are moderately present. </blockquote>
+<img src="/docs/our-data/morphological-informality/buildings-medium.png" alt="buildings-medium"/>
 <img src="/docs/our-data/morphological-informality/roads-medium.png" alt="roads-medium"/>
 
-
-*High*
-
-<blockquote>Paths and roads are narrow and unpaved. The paved road density is at least 0.3 km per km2.</blockquote>
-<img src="/docs/our-data/morphological-informality/roads-high.png" alt="roads-high" />
-
+### High
+<blockquote > Buildings are small and close together AND buildings are irregularly arranged (with varying alignment to neighbouring structures). Roads are hard to visualise or they are absent. </blockquote>
+<img src="/docs/our-data/morphological-informality/buildings-high.png" alt="buildings-high"/>
+<img src="/docs/our-data/morphological-informality/roads-high.png" alt="roads-high"/>
 
 <aside>
-💡 Together, these indicators combine to form the different classifications of morphological informality that you see reflected in the grid cells on our map. 
+💡 Together, the morphology of buildings and roads form the different levels of morphological informality that you see reflected in the grid cells on our map. 
 
 To learn more about how you can help improve the accuracy of these classifications, visit our page on [How to Validate Our Data](/docs/using-the-map/how-to-validate-our-data).
-
 </aside>
