@@ -1,8 +1,8 @@
 ---
-title: Locating Yourself
+title: Selecting Cells
 author: andrew.c.c.clarke@glasgow.ac.uk
 category: Using the Map
-tags: [navigation, map, how to use]
+tags: [data summary, map, how to use]
 ---
 
 # Selecting Cells
@@ -14,24 +14,21 @@ Selecting cells offers a way to compare data distributions for areas of the city
 
 ## Step-by-Step Guide to Selecting Cells
 
-1. **Open the Map Interface**
-   - Navigate to the map where you can see the city layout.
+1. **Open the Map Interface** - Navigate to the map where you can see the city layout.
 
-2. **Select Cells**
-   - Click on the cells on the map that you are interested in. Cells with a green border have been selected. Click the cell again to de-select it. 
+2. **Select Cells** - Click on the cells on the map that you are interested in. Cells with a green border have been selected. Click the cell again to de-select it. 
 
-3. **View Data Summary**
-   - Once cells are selected, the interface will automatically generate a text summary and a chart for each subdomain within the city. These summaries and charts will appear in the sidebar.
+3. **View Data Summary** - Once cells are selected, the interface will automatically generate a text summary and a chart for each subdomain within the city. These summaries and charts will appear in the sidebar.
 
-4. **Analyze the Data**
-   - Use the text summary to get a quick overview of the data for the selected cells.
-   - Use the chart to visually compare the data distributions of the selected area against the whole city.
+4. **Analyze the Data** - Use the text summary and chart to compare the data distributions of the selected area against the whole city.
 
 ## About Data Summaries
 
 Data summaries offer comparisons between citywide metrics and metrics for a selected area. For each dataset we have about a city - we'll generate a chart and a textual summary to help you gain more information about the selected area.
 
 **1. Charts**
+
+
 We generate a stacked bar chart showing data distributions for selected cells and the entire city.
 
 - X-Axis: Represents the percentage of each output category.
@@ -40,6 +37,8 @@ We generate a stacked bar chart showing data distributions for selected cells an
 - Tooltip: Provides detailed information about the percentage of each output category when hovering over the bars.
 
 **2. Text Summary**
+
+
 Our text summaries provides a concise textual interpretation of the data for the selected cells compared to the entire city. They aim to:
 
 - Summarize Key Metrics: Highlight important numerical values that summarize the data for the selected area.
