@@ -10,7 +10,7 @@ Selecting cells offers a way to compare data distributions for areas of the city
 
 > Start selecting cells by clicking them on the map. You'll see a green border appear around the cell to indicate that it's part of your selection
 
-<img src="/docs/using-the-map/locating-yourself/selected-cells.png" alt="selected-cells" width="100%"/>
+<img src="/docs/using-the-map/selecting-cells/selected-cells.png" alt="selected-cells" width="100%"/>
 
 ## Step-by-Step Guide to Selecting Cells
 
