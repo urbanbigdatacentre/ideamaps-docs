@@ -17,16 +17,16 @@ When you visit, use, or navigate our Services, we may process personal informati
 Some of the information may be considered "special" or "sensitive" in certain jurisdictions, for example your racial or ethnic origins, sexual orientation, and religious beliefs. We process location information, home location information and email addresses that you provide to us.
 
 ### Do we collect any information from third parties?  
-We may collect information from public databases, marketing partners, social media platforms, and other outside sources. Learn more about [**information collected from other sources**](#).  
+We may collect information from public databases, marketing partners, social media platforms, and other outside sources. Learn more about [**information collected from other sources**](#1-what-information-do-we-collect).  
 
 ### How do we process your information?  
-We process your information to provide, improve, and administer our Services, communicate with you, for security and fraud prevention, and to comply with law. We may also process your information for other purposes with your consent. We process your information only when we have a valid legal reason to do so. Learn more about [**how we process your information**](#).  
+We process your information to provide, improve, and administer our Services, communicate with you, for security and fraud prevention, and to comply with law. We may also process your information for other purposes with your consent. We process your information only when we have a valid legal reason to do so. Learn more about [**how we process your information**](#2-how-do-we-process-your-information).  
 
 ### In what situations and with which parties do we share personal information?  
 We may share information you submit to the IDEAMAPS Data Ecosystem with third parties such as third-party data owners. This information will never be personally identifiable, but it may include feedback that you have provided on datasets available to explore through our Services as well as information you provided about your background and digital literacy during the account creation process. Learn more about [when and with whom we share personal information](#3-when-and-with-whom-do-we-share-your-personal-information).
 
 ### What are your rights?  
-Depending on where you are located geographically, the applicable privacy law may mean you have certain rights regarding your personal information. Learn more about [**your privacy rights**](#).  
+Depending on where you are located geographically, the applicable privacy law may mean you have certain rights regarding your personal information. Learn more about [**your privacy rights**](#9-what-are-your-privacy-rights).  
 
 
 ## TABLE OF CONTENTS
