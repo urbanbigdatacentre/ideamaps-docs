@@ -11,7 +11,7 @@ This Privacy Notice for **IDEAMAPS Data Ecosystem ** ("**we**," "**us**," or "**
 *This summary provides key points from our Privacy Notice, but you can find out more details about any of these topics by clicking the link following each key point or by using our* [**table of contents**] *below to find the section you are looking for.*  
 
 ### What personal information do we process?  
-When you visit, use, or navigate our Services, we may process personal information depending on how you interact with us and the Services, the choices you make, and the products and features you use. Learn more about [**personal information you disclose to us**](#).  
+When you visit, use, or navigate our Services, we may process personal information depending on how you interact with us and the Services, the choices you make, and the products and features you use. Learn more about [**personal information you disclose to us**](#1-what-information-do-we-collect).  
 
 ### Do we process any sensitive personal information?  
 Some of the information may be considered "special" or "sensitive" in certain jurisdictions, for example your racial or ethnic origins, sexual orientation, and religious beliefs. We process location information, home location information and email addresses that you provide to us.
@@ -114,7 +114,7 @@ We will use the information we receive only for the purposes that are described 
 
 **In Short:** *We may transfer, store, and process your information in countries other than your own.*
 
-Our servers are located in the United Kingdom. If you are accessing our Services from outside, please be aware that your information may be transferred to, stored by, and processed by us in our facilities and in the facilities of the third parties with whom we may share your personal information (see ["WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?"](##3.-WHEN-AND-WITH-WHOM-DO-WE-SHARE-YOUR-PERSONAL-INFORMATION) above), and in other countries.
+Our servers are located in the United Kingdom. If you are accessing our Services from outside, please be aware that your information may be transferred to, stored by, and processed by us in our facilities and in the facilities of the third parties with whom we may share your personal information (see ["WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?"](#3-when-and-with-whom-do-we-share-your-personal-information) above), and in other countries.
 
 If you are a resident in the European Economic Area (EEA), United Kingdom (UK), or Switzerland, then these countries may not necessarily have data protection laws or other similar laws as comprehensive as those in your country. However, we will take all necessary measures to protect your personal information in accordance with this Privacy Notice and applicable law.
 
@@ -141,7 +141,7 @@ We do not knowingly collect, solicit data from, or market to children under 18 y
 **In Short:** *You may review, change, or terminate your account at any time, depending on your country, province, or state of residence.*
 
 ### **Withdrawing your consent:**  
-If we are relying on your consent to process your personal information, which may be express and/or implied consent depending on the applicable law, you have the right to withdraw your consent at any time. You can withdraw your consent at any time by contacting us using the contact details provided in the section ["HOW CAN YOU CONTACT US ABOUT THIS NOTICE?"](##HOW-CAN-YOU-CONTACT-US-ABOUT-THIS-NOTICE) below.
+If we are relying on your consent to process your personal information, which may be express and/or implied consent depending on the applicable law, you have the right to withdraw your consent at any time. You can withdraw your consent at any time by contacting us using the contact details provided in the section ["HOW CAN YOU CONTACT US ABOUT THIS NOTICE?"](#12-how-can-you-contact-us-about-this-notice) below.
 
 However, please note that this will not affect the lawfulness of the processing before its withdrawal nor, when applicable law allows, will it affect the processing of your personal information conducted in reliance on lawful processing grounds other than consent.
 
