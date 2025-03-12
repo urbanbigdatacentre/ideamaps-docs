@@ -6,8 +6,6 @@ This Privacy Notice for **IDEAMAPS Data Ecosystem ** ("**we**," "**us**," or "**
 
 **Questions or concerns?** Reading this Privacy Notice will help you understand your privacy rights and choices. We are responsible for making decisions about how your personal information is processed. If you do not agree with our policies and practices, please do not use our Services.  
 
----
-
 ## SUMMARY OF KEY POINTS  
 
 *This summary provides key points from our Privacy Notice, but you can find out more details about any of these topics by clicking the link following each key point or by using our* [**table of contents**] *below to find the section you are looking for.*  
@@ -47,7 +45,7 @@ Depending on where you are located geographically, the applicable privacy law ma
 12. [HOW CAN YOU CONTACT US ABOUT THIS NOTICE?](#12-how-can-you-contact-us-about-this-notice)
 13. [HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT FROM YOU?](#13-how-can-you-review-update-or-delete-the-data-we-collect-from-you)
 
----
+
 
 # 1. WHAT INFORMATION DO WE COLLECT?
 
@@ -63,7 +61,7 @@ We collect sensitive information including your location in the form of GPS coor
 We also collect email addresses at the point you create an account with our Services. This information allows you to access and manage your account. 
 None of the sensitive information you provide to us will be shared with a third party.
 
----
+
 
 ## Information automatically collected
 
@@ -73,7 +71,7 @@ We automatically collect certain information when you visit, use, or navigate th
 
 Like many businesses, we also collect information through cookies and similar technologies.
 
----
+
 
 # 2. HOW DO WE PROCESS YOUR INFORMATION?
 
@@ -136,7 +134,7 @@ When we have no ongoing legitimate business need to process your personal inform
 
 We do not knowingly collect, solicit data from, or market to children under 18 years of age, nor do we knowingly sell such personal information. By using the Services, you represent that you are at least 18 or that you are the parent or guardian of such a minor and consent to such minor dependent’s use of the Services. If we learn that personal information from users less than 18 years of age has been collected, we will deactivate the account and take reasonable measures to promptly delete such data from our records. If you become aware of any data we may have collected from children under age 18, please contact us at \_\_\_\_\_\_\_\_.
 
----
+
 
 # 9. WHAT ARE YOUR PRIVACY RIGHTS?
 
