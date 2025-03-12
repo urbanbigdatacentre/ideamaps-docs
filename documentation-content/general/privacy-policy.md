@@ -8,7 +8,7 @@ This Privacy Notice for **IDEAMAPS Data Ecosystem ** ("**we**," "**us**," or "**
 
 ## SUMMARY OF KEY POINTS  
 
-*This summary provides key points from our Privacy Notice, but you can find out more details about any of these topics by clicking the link following each key point or by using our* [**table of contents**] *below to find the section you are looking for.*  
+*This summary provides key points from our Privacy Notice, but you can find out more details about any of these topics by clicking the link following each key point or by using our* table of contents *below to find the section you are looking for.*  
 
 ### What personal information do we process?  
 When you visit, use, or navigate our Services, we may process personal information depending on how you interact with us and the Services, the choices you make, and the products and features you use. Learn more about [**personal information you disclose to us**](#1-what-information-do-we-collect).  
