@@ -1,4 +1,10 @@
-# PRIVACY NOTICE
+---
+title: Privacy Policy
+author: andrew.c.clarke@glasgow.ac.uk
+category: General
+tags: [legal, your data]
+---
+# PRIVACY Policy
 
 **Last updated** 12/03/2025
 
