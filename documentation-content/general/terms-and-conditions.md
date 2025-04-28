@@ -63,11 +63,11 @@ We accept no liability for any claims, penalties, loss or expenses arising from 
 
 University of Glasgow is the owner, or the licensee of, all intellectual property rights contained within the website and in the content published on the Website.
 
-The Website and all content published on it are made available to you under the Creative Commons Attribution Non-Commercial 4.0 International Public License (available at <https://creativecommons.org/licenses/by-nc/4.0/legalcode>).
+The Website and all content published on it are made available to you under the Creative Commons Attribution Non-Commercial 4.0 International Public License (available [here](https://creativecommons.org/licenses/by-nc/4.0/legalcode)).
 
 Any other use of the Website or the content published on it requires prior written consent from the University of Glasgow.
 
-**Governing Law/Jurisdiction**
+**Governing Law and Jurisdiction**
 
 These Website Terms of Use shall be governed by and construed in accordance with the laws of Scotland and any disputes that may arise will be subject to the jurisdiction of the Scottish courts.
 
