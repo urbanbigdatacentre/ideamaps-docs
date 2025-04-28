@@ -1,6 +1,6 @@
 ---
 title: Privacy Policy
-author: andrew.c.clarke@glasgow.ac.uk
+author: s.girgin@utwente.nl
 category: General
 tags: [legal, your data]
 ---
