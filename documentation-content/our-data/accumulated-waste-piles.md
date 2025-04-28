@@ -57,11 +57,11 @@ The dataset groups places into three levels based on how likely you are to find 
 <img src="/docs/our-data/accumulated-waste-piles/H_NB.png" alt="waste-piles-high"/>
 
 ### **Summaries Table**
-| Level | Probability | Situation Observed | Reality Estimated | Validation | 
-|-|-----|----------|----------|----------|
-| Low | 0 – 2.4% | - **Unlikely** to see waste piles in this area<br>- May indicate **no data** was available for this location | - No dumping site exists<br>- Domestic waste might be temporarily piled for collection, with regular pickup by authorities | - **No** accumulated waste piles typically observed<br>- **Good, regular waste collection** service and management|
-| Medium | 2.5% – 16.4% | - **Some chance** of seeing waste piles on the street<br>- Waste is likely **temporary** | - Waste is collected by services but may experience delays | - **Occasional** waste piles observed<br>- Waste collection exists but **lacks regularity** | 
-| High | 16.4% – 100% | - **Very likely** to see waste piles<br>- Piles are often **large** | - Waste accumulates without proper collection<br>-- Persistent piles may become informal dumping sites with minimal/no management | - **Frequent** waste piles observed<br>- **Lacks waste collection service**; minimal to no waste management
+| Level | Probability | Situation Observed                                                                                            | Reality Estimated                                                                                                                  | Validation                                                                                                          | 
+|-|-----|---------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------|
+| Low | 0 – 2.4% | - **Unlikely** to see waste piles in this area<br/>- May indicate **no data** was available for this location | - No dumping site exists<br/>- Domestic waste might be temporarily piled for collection, with regular pickup by authorities        | - **No** accumulated waste piles typically observed<br/>- **Good, regular waste collection** service and management |
+| Medium | 2.5% – 16.4% | - **Some chance** of seeing waste piles on the street<br/>- Waste is likely **temporary**                     | - Waste is collected by services but may experience delays                                                                         | - **Occasional** waste piles observed<br/>- Waste collection exists but **lacks regularity**                        | 
+| High | 16.4% – 100% | - **Very likely** to see waste piles<br/>- Piles are often **large**                                          | - Waste accumulates without proper collection<br/>-- Persistent piles may become informal dumping sites with minimal/no management | - **Frequent** waste piles observed<br/>- **Lacks waste collection service**; minimal to no waste management        
 
 
 
