@@ -8,17 +8,20 @@ tags: [legal, your data]
 
 **Information about us**
 
-The website: \[ideamapsdataecosystem.org\], together with any associated mobile application (the "Website") is owned and controlled by the University Court of the University of Glasgow incorporated under the Universities (Scotland) Act 1889 and having our principal office at University Avenue, Glasgow G12 8QQ, a registered Scottish charity in terms of Section 13 (2) of the Charities and Trustee Investment (Scotland) Act 2005 (Charity Number SC004401, Charity Name 'University of Glasgow Court') (“University of Glasgow”, “us”, “we” and “our”)
+The website: ideamapsdataecosystem.org, together with any associated mobile application (the "Website") is owned and controlled by the University Court of the University of Glasgow incorporated under the Universities (Scotland) Act 1889 and having our principal office at University Avenue, Glasgow G12 8QQ, a registered Scottish charity in terms of Section 13 (2) of the Charities and Trustee Investment (Scotland) Act 2005 (Charity Number SC004401, Charity Name 'University of Glasgow Court') (“University of Glasgow”, “us”, “we” and “our”)
 
 This website has been created in collaboration with:
 
-\[Insert Details of Project Partner 1\]
+- University of Glasgow
+- University of Twente
+- University of Lagos
+- African Population and Health Research Center
+- University of Leeds
+- George Washington University
 
-\[Insert Details of Project Partner 2\]
+In these Website Terms of Use the project partners shall be referred to as the “Collaborators”
 
-In these Website Terms of Use the \[Project Partner 1\] and the \[Project Partner 2\] shall be referred to as the “Collaborators”
-
-The website supports the \[Details of Project\].
+The website supports the IDEAMAPS Data Ecosystem project.
 
 **Use & Access**
 
@@ -30,7 +33,7 @@ Access to the Website is on a temporary basis and we may withdraw or amend it at
 
 Please read our Privacy Policy for details of how we use information about you.
 
-**\[Include Privacy Policy Link\]**
+[Privacy Policy](/docs/general/privacy-policy)
 
 **Prohibited Uses**
 
@@ -74,7 +77,7 @@ The University of Glasgow may revise these terms and conditions at any time. We 
 
 **Enquiries**
 
-Please contact XXXXXXXXXX if you have any enquiries about the Website.
+Please contact [admin@ideamapsnetwork.org](mailto:admin@ideamapsnetwork.org) if you have any enquiries about the Website.
 
 **MEMBERSHIP AND CONTRIBUTOR TERMS AND CONDITIONS**
 
@@ -94,7 +97,7 @@ Registration and contribution of content to the website does not imply endorseme
 
 **Membership Termination**
 
-If you wish to terminate your membership, you may do so by email to \[ \].
+If you wish to terminate your membership, you may do so by email to [admin@ideamapsnetwork.org](mailto:admin@ideamapsnetwork.org).
 
 We may, for any reason, immediately suspend or terminate your membership at any time by sending you an e-mail to the e-mail address you provide on registration.
 
