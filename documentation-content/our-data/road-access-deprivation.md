@@ -24,17 +24,17 @@ Below, we give definitions of the road access deprivation levels.
 ### Low
 <blockquote > The road network is paved and in good condition. Most buildings in these areas are directly connected to motorable roads, meaning no buildings block their access to the nearest road. Areas with no buildings are also categorised as low.</blockquote>
 
-<img src="/docs/our-data/road-access-deprivation/example-low-road-access-deprivation.png" alt="example-low">
+<img src="/docs/our-data/road-access-deprivation/example-low-road-access-deprivation.png" alt="example-low"/>
 
 ### Medium
 <blockquote> Roads are unpaved but motorable. Most buildings are directly connected to roads, meaning no buildings block their access to the road network. </blockquote>
 
-<img src="/docs/our-data/road-access-deprivation/example-medium-road-access-deprivation.png" alt="example-medium">
+<img src="/docs/our-data/road-access-deprivation/example-medium-road-access-deprivation.png" alt="example-medium"/>
 
 ### High
 <blockquote > Motorable roads are sparse. Most buildings have only indirect access to the road network via paths, meaning more than one building is generally located between a building and its nearest road. </blockquote>
 
-<img src="/docs/our-data/road-access-deprivation/example-high-road-access-deprivation.png" alt="example-high">
+<img src="/docs/our-data/road-access-deprivation/example-high-road-access-deprivation.png" alt="example-high"/>
 
 💡 Together, the accessibility of roads from buildings and road surface types (paved/unpaved) form the different levels of road access deprivation that you see reflected in the grid cells on our map. 
 
@@ -48,11 +48,11 @@ In our model, we measure road accessibility using the number of buildings inters
 
 First, the model determines the nearest point on the nearest motorable road and connects this point to the middle point (i.e., centroid) of the building. Then, the number of buildings intersecting the line between the middle point of the building and the nearest motorable road point is measured (see illustration below).
 
-<img src="/docs/our-data/road-access-deprivation/insights-elements-road-access-deprivation.png" alt="insights-elements">
+<img src="/docs/our-data/road-access-deprivation/insights-elements-road-access-deprivation.png" alt="insights-elements"/>
 
 We compute the number of buildings intersecting the line between a building and its nearest road point for each individual building in a grid cell. We show the resulting values for the buildings in an informal area (left illustration below) and a formal area (right illustration below). Values are expected to be higher in informal areas because many buildings are only connected to motorable roads via footpaths.
 
-<img src="/docs/our-data/road-access-deprivation/insights-metric-road-access-deprivation.png" alt="insights-metric">
+<img src="/docs/our-data/road-access-deprivation/insights-metric-road-access-deprivation.png" alt="insights-metric"/>
 
 In order to aggregate values to our 100 m x 100 m grid, we calculate the average value of this of the buildings located within a grid cell.
 
