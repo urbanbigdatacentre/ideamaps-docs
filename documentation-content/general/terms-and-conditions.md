@@ -1,5 +1,5 @@
 ---
-title: Privacy Policy
+title: Terms and Conditions
 author: s.girgin@utwente.nl
 category: General
 tags: [legal, your data]
