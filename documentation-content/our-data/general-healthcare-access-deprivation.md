@@ -1,5 +1,5 @@
 ---
-title: Maternal Care Access Deprivation 
+title: General Healthcare Access Deprivation
 author: Diego Pajarito Grajales - Diego.PajaritoGrajales@glasgow.ac.uk, Xingyi Du - xingyi.du@glasgow.ac.uk
 category: Our Data
 tags: [General Health Care, Accessibility]  
