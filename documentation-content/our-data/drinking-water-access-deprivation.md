@@ -24,7 +24,7 @@ Below, we give the adopted definitions of Drinking Water Access Deprivation:
 
 > My neighbourhood has good access to improved waterpoints within short walking distance. Water is reliable, safe, and affordable, and competition for facilities is low.
 
-<img src="/docs/our-data/drinking-water-access-deprivation/drinking-water-access-deprivation-low.png" alt="example-low">
+<img src="/docs/our-data/drinking-water-access-deprivation/drinking-water-access-deprivation-low.png" alt="example-low"/>
 
 ---
 
@@ -32,7 +32,7 @@ Below, we give the adopted definitions of Drinking Water Access Deprivation:
 
 > My neighbourhood has access to some waterpoints, but I face trade-offs: either long walking times, inconsistent service, or queuing at crowded points. Water is sometimes affordable and safe but not always guaranteed.
 
-<img src="/docs/our-data/drinking-water-access-deprivation/drinking-water-access-deprivation-medium.png" alt="example-medium">
+<img src="/docs/our-data/drinking-water-access-deprivation/drinking-water-access-deprivation-medium.png" alt="example-medium"/>
 
 ---
 
@@ -40,7 +40,7 @@ Below, we give the adopted definitions of Drinking Water Access Deprivation:
 
 > It is difficult to find adequate drinking water in my neighbourhood. I walk long distances (often more than 30 minutes) or rely on unsafe/unreliable sources. Competition for improved waterpoints is high, and affordability is a barrier.
 
-<img src="/docs/our-data/drinking-water-access-deprivation/drinking-water-access-deprivation-high.png" alt="example-high">
+<img src="/docs/our-data/drinking-water-access-deprivation/drinking-water-access-deprivation-high.png" alt="example-high"/>
 
 ---
 
