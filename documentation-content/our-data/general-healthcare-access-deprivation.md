@@ -26,17 +26,17 @@ This dataset relates to the general healthcare services offered by public facili
 
 
 ### Low
-<blockquote> My neighbourhood has multiple options for accessing primary healthcare. There are enough public facilities to choose from within walking distance <span style="font-size: smaller; font-style: italic;">(e.g., 4 or more for Kano and Lagos, 2 or more for Nairobi)</span>, or if using a vehicle  <span style="font-size: smaller; font-style: italic;">(e.g., 15 or more for Kano and Lagos, 4 or more for Nairobi)</span>.</blockquote>
+<blockquote> My neighbourhood has multiple options for accessing primary healthcare. There are enough public facilities to choose from within walking distance (e.g., 4 or more for Kano and Lagos, 2 or more for Nairobi), or if using a vehicle (e.g., 15 or more for Kano and Lagos, 4 or more for Nairobi).</blockquote>
 
 <img src="/docs/our-data/general-healthcare-access-deprivation/general-healthcare-access-deprivation-low.png" alt="example-low"/>
 
 ### Medium
-<blockquote> There are some options to access primary healthcare in my neighbourhood. A few facilities are accessible on foot <span style="font-size: smaller; font-style: italic;">(e.g., no more than 3 for Kano and Lagos, no more than 1 for Nairobi)</span> , but it is better to consider using a vehicle to have alternatives.</blockquote>
+<blockquote> There are some options to access primary healthcare in my neighbourhood. A few facilities are accessible on foot (e.g., no more than 3 for Kano and Lagos, no more than 1 for Nairobi), but it is better to consider using a vehicle to have alternatives.</blockquote>
 
 <img src="/docs/our-data/general-healthcare-access-deprivation/general-healthcare-access-deprivation-medium.png" alt="example-medium"/>
 
 ### High
-<blockquote> My neighbourhood has limited options for accessing primary healthcare. There is only one <span style="font-size: smaller; font-style: italic;">(e.g.,Kano and Lagos)</span> or no <span style="font-size: smaller; font-style: italic;">(e.g.,Nairobi)</span> public healthcare facility nearby. Therefore, a vehicle is required to access public facilities.</blockquote>
+<blockquote> My neighbourhood has limited options for accessing primary healthcare. There is only one (e.g., Kano and Lagos) or no (e.g., Nairobi) public healthcare facility nearby. Therefore, a vehicle is required to access public facilities.</blockquote>
 
 <img src="/docs/our-data/general-healthcare-access-deprivation/general-healthcare-access-deprivation-high.png" alt="example-high"/>
 
